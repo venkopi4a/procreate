@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elara Vance - Procreate Artist Portfolio</title>
+    <meta name="description" content="A digital art gallery showcasing the work of Elara Vance, a digital artist specializing in Procreate on the iPad.">
+    <meta name="keywords" content="Procreate Artist, Digital Art, Portfolio, iPad Artist, Illustration, Digital Painting">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎨</text></svg>">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;700&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #F5F5F4; /* Light Stone */
+            color: #292524; /* Dark Stone */
+        }
+        .dark body {
+            background-color: #1c1917; /* Dark Stone */
+            color: #e7e5e4; /* Light Stone */
+        }
+        h1, h2, h3 {
+            font-family: 'Manrope', sans-serif;
+            font-weight: 700;
+        }
+        .font-serif-accent {
+            font-family: 'Lora', serif;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .hero-bg {
+            background-image: url('https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2574&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* For parallax effect */
+        }
+        .lightbox-backdrop {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+    </style>
+</head>
+<body class="transition-colors duration-300">
+
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="text-xl font-bold tracking-wider">ELARA VANCE</a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#about" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors">About</a>
+                <a href="#portfolio" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors">Portfolio</a>
+                <a href="#process" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors">Process</a>
+                <a href="#contact" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors">Contact</a>
+            </nav>
+            <button id="theme-toggle" class="p-2 rounded-full focus:outline-none focus:ring-2 focus:ring-amber-500">
+                <i data-feather="sun" class="dark:hidden"></i>
+                <i data-feather="moon" class="hidden dark:block"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="h-screen w-full hero-bg relative flex items-center justify-center text-white text-center">
+            <div class="absolute inset-0 bg-black opacity-50"></div>
+            <div class="relative z-10 px-4">
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight">ELARA VANCE</h1>
+                <p class="mt-4 text-lg md:text-2xl font-serif-accent italic">Digital Dreams on Canvas — Made with Procreate.</p>
+                <div class="mt-8 space-x-4">
+                    <a href="#portfolio" class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-full transition-transform transform hover:scale-105">
+                        View Portfolio
+                    </a>
+                    <a href="#contact" class="border-2 border-white hover:bg-white hover:text-black text-white font-bold py-3 px-8 rounded-full transition-all">
+                        Contact
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-20 md:py-32 fade-in">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-3 gap-12 items-center">
+                    <div class="md:col-span-1 flex justify-center">
+                        <img src="https://images.unsplash.com/photo-1581403341630-a382b63e5883?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2574&q=80" alt="Portrait of Elara Vance" class="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover shadow-2xl ring-4 ring-amber-200 dark:ring-amber-800">
+                    </div>
+                    <div class="md:col-span-2">
+                        <h2 class="text-4xl md:text-5xl font-bold mb-4">A Canvas in My Hands</h2>
+                        <p class="text-lg text-stone-600 dark:text-stone-300 mb-6 leading-relaxed">
+                            Hello! I'm Elara, a digital artist with a passion for bringing imagined worlds to life. My journey began the moment I picked up an Apple Pencil. For me, Procreate on the iPad isn't just software; it's an infinite canvas where every brush stroke feels intuitive and every color is at my fingertips.
+                        </p>
+                        <p class="text-lg text-stone-600 dark:text-stone-300 leading-relaxed">
+                            Inspired by the quiet moments in nature and the grand narratives of fantasy, I strive to create art that tells a story and evokes a sense of wonder. My creative process is a dance between deliberate strokes and happy accidents, always guided by the pursuit of light and emotion.
+                        </p>
+                        <div class="mt-8 pt-6 border-t border-stone-300 dark:border-stone-700">
+                            <h3 class="text-xl font-bold mb-3">My Digital Toolkit</h3>
+                            <p class="font-serif-accent text-lg italic text-stone-500 dark:text-stone-400">iPad Pro, Apple Pencil, and Procreate</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="py-20 md:py-32 bg-stone-200 dark:bg-stone-950 fade-in">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold">My Works</h2>
+                    <p class="mt-4 text-lg text-stone-600 dark:text-stone-300">A selection of my favorite pieces created in Procreate.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="portfolio-item group relative overflow-hidden rounded-lg shadow-lg cursor-pointer" data-title="Celestial Gaze" data-description="A portrait exploring the cosmos within. Created with custom nebula brushes in Procreate.">
+                        <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2574&q=80" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-500 flex items-center justify-center">
+                            <h3 class="text-white text-2xl font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-500">Celestial Gaze</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio-item group relative overflow-hidden rounded-lg shadow-lg cursor-pointer" data-title="Forest Spirit" data-description="A mystical creature found in the heart of an ancient forest. Light and shadow were key elements in this piece.">
+                        <img src="https://images.unsplash.com/photo-1617450365313-249b5b33a4b6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2574&q=80" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-500 flex items-center justify-center">
+                             <h3 class="text-white text-2xl font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-500">Forest Spirit</h3>
+                        </div>
+                    </div>
+                     <div class="portfolio-item group relative overflow-hidden rounded-lg shadow-lg cursor-pointer" data-title="City of Dreams" data-description="An abstract cityscape painted during a quiet evening, reflecting the vibrant energy of urban life.">
+                        <img src="https://images.unsplash.com/photo-1554189097-90d3b6e8a3a9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2576&q=80" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-500 flex items-center justify-center">
+                             <h3 class="text-white text-2xl font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-500">City of Dreams</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio-item group relative overflow-hidden rounded-lg shadow-lg cursor-pointer" data-title="Ocean's Whisper" data-description="Capturing the serene and powerful nature of the sea using Procreate's water brushes.">
+                        <img src="https://images.unsplash.com/photo-1549488344-cbb6c34cf08b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2574&q=80" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-500 flex items-center justify-center">
+                            <h3 class="text-white text-2xl font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-500">Ocean's Whisper</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio-item group relative overflow-hidden rounded-lg shadow-lg cursor-pointer" data-title="Autumn Bloom" data-description="A study of texture and warm colors, inspired by the changing leaves of fall.">
+                        <img src="https://images.unsplash.com/photo-1574716462795-3b154815f9b4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2574&q=80" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-500 flex items-center justify-center">
+                            <h3 class="text-white text-2xl font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-500">Autumn Bloom</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio-item group relative overflow-hidden rounded-lg shadow-lg cursor-pointer" data-title="Star Hopper" data-description="A whimsical character exploring a galaxy of its own making. Animation features in Procreate were used for the star trails.">
+                        <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2672&q=80" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-500 flex items-center justify-center">
+                            <h3 class="text-white text-2xl font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-500">Star Hopper</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="process" class="py-20 md:py-32 fade-in">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold">From Sketch to Finish</h2>
+                    <p class="mt-4 text-lg text-stone-600 dark:text-stone-300">A glimpse into how my ideas take shape in Procreate.</p>
+                </div>
+                <div class="relative w-full max-w-4xl mx-auto">
+                    <div class="aspect-w-16 aspect-h-9">
+                        <iframe src="https://www.youtube.com/embed/g2s_0S113aE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="rounded-lg shadow-2xl"></iframe>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 mt-16 text-center">
+                    <div>
+                        <div class="text-amber-500 dark:text-amber-400 mb-4"><i data-feather="edit-3" class="w-12 h-12 mx-auto"></i></div>
+                        <h3 class="text-2xl font-bold mb-2">1. The Rough Sketch</h3>
+                        <p class="text-stone-600 dark:text-stone-300">Every piece begins with a loose sketch to establish composition and flow. This is where ideas run wild.</p>
+                    </div>
+                    <div>
+                        <div class="text-amber-500 dark:text-amber-400 mb-4"><i data-feather="layers" class="w-12 h-12 mx-auto"></i></div>
+                        <h3 class="text-2xl font-bold mb-2">2. Color & Layers</h3>
+                        <p class="text-stone-600 dark:text-stone-300">I build up colors and textures on different layers, working from broad strokes to finer details.</p>
+                    </div>
+                    <div>
+                        <div class="text-amber-500 dark:text-amber-400 mb-4"><i data-feather="sparkles" class="w-12 h-12 mx-auto"></i></div>
+                        <h3 class="text-2xl font-bold mb-2">3. Final Touches</h3>
+                        <p class="text-stone-600 dark:text-stone-300">The final stage involves adding highlights, shadows, and special effects that make the artwork pop.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 md:py-32 bg-stone-200 dark:bg-stone-950 fade-in">
+            <div class="container mx-auto px-6 max-w-3xl text-center">
+                <h2 class="text-4xl md:text-5xl font-bold">Let's Create Together</h2>
+                <p class="mt-4 text-lg text-stone-600 dark:text-stone-300 mb-10">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+                <form action="#" method="POST" class="text-left space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <input type="text" placeholder="Your Name" class="w-full p-4 rounded-md bg-stone-50 dark:bg-stone-800 border border-stone-300 dark:border-stone-700 focus:ring-2 focus:ring-amber-500 outline-none" required>
+                        <input type="email" placeholder="Your Email" class="w-full p-4 rounded-md bg-stone-50 dark:bg-stone-800 border border-stone-300 dark:border-stone-700 focus:ring-2 focus:ring-amber-500 outline-none" required>
+                    </div>
+                    <textarea placeholder="Your Message" rows="6" class="w-full p-4 rounded-md bg-stone-50 dark:bg-stone-800 border border-stone-300 dark:border-stone-700 focus:ring-2 focus:ring-amber-500 outline-none" required></textarea>
+                    <div class="text-center">
+                        <button type="submit" class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-12 rounded-full transition-transform transform hover:scale-105">Send Message</button>
+                    </div>
+                </form>
+                <div class="mt-16">
+                    <p class="text-stone-600 dark:text-stone-400 mb-4">Find me on other platforms:</p>
+                    <div class="flex justify-center space-x-6">
+                        <a href="#" class="text-stone-500 hover:text-amber-500 dark:text-stone-400 dark:hover:text-amber-400 transition-colors"><i data-feather="instagram" class="w-7 h-7"></i></a>
+                        <a href="#" class="text-stone-500 hover:text-amber-500 dark:text-stone-400 dark:hover:text-amber-400 transition-colors"><i data-feather="pen-tool" class="w-7 h-7"></i></a> <a href="#" class="text-stone-500 hover:text-amber-500 dark:text-stone-400 dark:hover:text-amber-400 transition-colors"><i data-feather="briefcase" class="w-7 h-7"></i></a> <a href="#" class="text-stone-500 hover:text-amber-500 dark:text-stone-400 dark:hover:text-amber-400 transition-colors"><i data-feather="mail" class="w-7 h-7"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 text-center text-stone-500 dark:text-stone-400">
+        <p>&copy; 2025 Elara Vance. All Rights Reserved.</p>
+        <p class="font-serif-accent italic mt-1">Crafted with 🧡 in Procreate</p>
+    </footer>
+
+    <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 lightbox-backdrop transition-opacity duration-300">
+        <div class="relative bg-white dark:bg-stone-900 rounded-lg shadow-2xl w-full max-w-4xl max-h-[90vh] flex flex-col md:flex-row overflow-hidden">
+            <button id="lightbox-close" class="absolute top-4 right-4 text-stone-600 dark:text-stone-300 hover:text-black dark:hover:text-white z-20">
+                <i data-feather="x" class="w-8 h-8"></i>
+            </button>
+            <div class="w-full md:w-2/3">
+                <img id="lightbox-img" src="" alt="" class="w-full h-full object-contain">
+            </div>
+            <div class="w-full md:w-1/3 p-6 flex flex-col justify-center bg-stone-50 dark:bg-stone-800">
+                <h3 id="lightbox-title" class="text-3xl font-bold mb-3"></h3>
+                <p id="lightbox-desc" class="text-stone-600 dark:text-stone-300 leading-relaxed"></p>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        // --- Feather Icons ---
+        feather.replace();
+
+        // --- Dark/Light Mode Toggle ---
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlEl = document.documentElement;
+
+        // On page load or when changing themes, best to add inline in `head` to avoid FOUC
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlEl.classList.add('dark');
+        } else {
+            htmlEl.classList.remove('dark');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            if (htmlEl.classList.contains('dark')) {
+                htmlEl.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            } else {
+                htmlEl.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+
+        // --- Navbar Scroll Effect ---
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-stone-100/80', 'dark:bg-stone-900/80', 'backdrop-blur-sm', 'shadow-md');
+            } else {
+                navbar.classList.remove('bg-stone-100/80', 'dark:bg-stone-900/80', 'backdrop-blur-sm', 'shadow-md');
+            }
+        });
+        
+        // --- Fade-in on Scroll Animation ---
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // --- Lightbox Logic ---
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxTitle = document.getElementById('lightbox-title');
+        const lightboxDesc = document.getElementById('lightbox-desc');
+        const lightboxClose = document.getElementById('lightbox-close');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        portfolioItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const img = item.querySelector('img');
+                const title = item.dataset.title;
+                const description = item.dataset.description;
+
+                lightboxImg.src = img.src;
+                lightboxTitle.textContent = title;
+                lightboxDesc.textContent = description;
+                
+                lightbox.classList.remove('hidden');
+                lightbox.classList.add('flex');
+                document.body.style.overflow = 'hidden'; // Prevent scrolling background
+            });
+        });
+
+        function closeLightbox() {
+            lightbox.classList.add('hidden');
+            lightbox.classList.remove('flex');
+            document.body.style.overflow = 'auto'; // Restore scrolling
+        }
+
+        lightboxClose.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+    </script>
+</body>
+</html>
